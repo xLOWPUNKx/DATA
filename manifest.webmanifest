@@ -1,0 +1,17 @@
+{
+  "id": "./",
+  "name": "DATA: Hub Guru Data SMK Seri Pagi",
+  "short_name": "DATA",
+  "description": "Dashboard, Analitik, Tindakan & Akses untuk guru SMK Seri Pagi",
+  "lang": "ms",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#010726",
+  "theme_color": "#1D4ED8",
+  "icons": [
+    { "src": "ikon-data-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "ikon-data-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "ikon-data-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
