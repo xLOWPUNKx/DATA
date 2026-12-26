@@ -1,2 +1,2 @@
 /* ✏️ TUKAR SATU PERKARA SAHAJA: tampal Web app URL Apps Script (berakhir /exec) di antara tanda ' ' */
-window.HUB_API = 'TAMPAL_URL_WEB_APP_DI_SINI';
+window.HUB_API = 'https://script.googleusercontent.com/a/macros/moe-dl.edu.my/echo?user_content_key=AYwcFurH7J8vzypWkylhx-RWAdDn9hn97As3jiOiuN98B7aXW_EjRI9z6X4kziOhMnZPM33lQ8wBxRDvKE6bcNvzPR_g6w0KIMGuwZQAUZqRRr_5fp72BXX1gmw2n-elR4hzhctvlnx_KHKnMi4E5XXgjkTDi8SFruVOA2HjGbqkNif31_tHyfRNiA53r_14hb7oQfLPyLO5WkrchlcEuxjv-b8A1SvBHY_f5M7Dl_L06KxcpG9cazwSG6sAEyPUWD2XZuhtRud3_aAD_jKa-t6tYQlu21rVsktwKXiRZBnEHNsqCIAeTtY&lib=M1RNKtUQfXQcYNRAqLau3KK3C2C4aebcE';
